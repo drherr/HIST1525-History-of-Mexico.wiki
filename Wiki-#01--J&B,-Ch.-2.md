@@ -5,6 +5,10 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+***
+**Andrew Barnhart**, @arb205
+“Most important, the Liberals sought to turn a country in which the Roman Catholic Church held half the arable land and small landed oligarchy much of the rest of the nation of property owners. They also desired to erode the influence of the Church, which enjoyed a virtual monopoly over the educational system and also served as the country’s moneylender and real estate broker.”    Pg. 16
+I chose this quote from the reading because of the impact that the Mexican people saw after the Mexican-American war. They saw that the church and others within the government were creating this giant monopoly on everything that the people need to survive. So Juan Alvarez took many young idealists out of the spotlight of the politics to focus on restructuring the nation economically and politically. This is one of the biggest changes that came to Mexico in this time. The reason being is that the people are now realizing that the current state of their country is not suitable for them to continue to live in without change. This realization, sparks rebellion, and further speaks later on when the Mexican revolution begins to take action. Even with the changes made to the Political standpoint, Mexico still had issues in the new Liberal constitution. These problems are the ones that lead to the actual Mexican revolution in 1910, which includes the downfall of the Porfiato. 
 
 ***
 **Tyler D’Ascenzo** - @tylerdascenzo
