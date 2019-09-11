@@ -5,6 +5,9 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+Kelssi Aguilar-- (@kelssiaguilar)
+“To Mexicans laid off during the Great Depression, it became ever more apparent that the existing political system was a revolution in name only.” pg. 121
+It is significant in the fact that, once people and parties come into power, all efforts and ideas that were presented in order for these parties to gain popularity, are lost. Mentioned in class before, it is well known that power changes people and for many, it is the catalyst for corruption. On page 122 it states that, “they still dragged their feet on meaningful social reform in the midst of the great economic crisis.” From what I understand, the PNR, or “revolutionary party,” was very reluctant on making efforts to help the people, given that they were in the middle of economic downfall. However, it makes me question what life was like for Mexicans under PNR rule, whenever it came to hardships the government had to face. Was the government willing to continue to drag their feet and turn a blind eye on reform? How can this party have the audacity to label itself as revolutionary when did not offer much opportunity nor did it have the intention to help people progress? The quote explicitly states that the party was a revolution only because of the title it held, which can be said for a lot of existing democrartic parties over the world. It is very clear that Mexico has has a long run with failed and corrupt power. 
 
 Javin Melvin (@jmelv)
 “Governor Tomas Garrido Canabal converted church buildings into schools. In Veracruz, Governor Tejeda had limited the number of priests to one for each 100,000 inhabitants.” (Page 121) 
