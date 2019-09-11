@@ -5,6 +5,12 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+
+Javin Melvin (@jmelv)
+“Governor Tomas Garrido Canabal converted church buildings into schools. In Veracruz, Governor Tejeda had limited the number of priests to one for each 100,000 inhabitants.” (Page 121) 
+This quote explains how backwards the Mexican society was in terms to the rest of the world. Most of the world, including their neighbor the US, integrated government and religion profusely. Even in the more ancient times, for example the Aztecs, religion was such a big part in their ideals as a government and as people. Mexico instead wanted to focus on “socialist education” which focused on rational ideas and scientific research. Religion isn’t socialist because religion isn’t rational. No one knows if any religion is factual or are people just trying to make money from suckers. This separation of church and state prompted another Cristero War, and the religious peoples of Mexico used slogan saying that socialist education is the devils work. Most of history and modern-day governments are surrounded by religion, but Mexico opted out of that spectrum. The Mexican government wanted to get the population turned away from religion and focus on science, but it instead created an uprising. Making your population of people turn away from religion will prompt many problems, luckily nothing to destructive happened. 
+
+
 Alyssia Williams (@arw85)
 “In every part of the republic, the candidate took time to chat with ordinary people: men, women, and children, old and young, sick and healthy, rich and poor, urban and rural, indigenous and mestizo.” Pg. 153 (electronic)
 
