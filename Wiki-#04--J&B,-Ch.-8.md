@@ -5,6 +5,10 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+Kelssi Aguilar-- (@kelssiaguilar) 
+“My real commander is the people.” pg. 167
+When reading the chapter and the book, what stood out to me the most was that Mexico has only ever had a handful of presidents who have focused their reforms on the people and not globalization. However, after being elected in 1970, president Echeverría very much resembled Cardenas, one of Mexico’s best presidents. It is very clear that Echeverría’s main focus is the progression of the people and to push Mexico to be a more stable state, something Mexico was in dire need of. Then you have President Portillo, who somewhat brings in reform but still managed to “create the economic mess that made neoliberalism possible” (179). Let’s not forget President Salinas who kind of, most definitely, ruined the last bit of change the revolution had brought. The point I am trying to make is that for presidents like Cardenas, Echeverría and maybe Portillo, the people are their top priority. For Mexico, there is this never ending cycle of having multiple awful presidents back to back and then when there is finally a good one, their successor dismantles all their progress. Furthermore, it is not just the fact that presidents like Salina don’t prioritize their people, but they are very persistent when it comes to brushing the revolution, the sacrifices and the people who started the resistance from the ground up, under the rug. A great Mexico has the people in mind and so far, Mexico has not been so great. 
+
 Javin Melvin (@jmelv)
 Page. 176
 “By any measure, the corruption of the Lopez Portillo years made all previous rulers—even Miguel Aleman’s self-enriching clique—appear relatively honest by comparison. In 1982 the president left office in infamy.” (Page 176)
