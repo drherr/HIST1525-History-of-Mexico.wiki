@@ -5,6 +5,10 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+Kelssi Aguilar (@kelssiaguilar)
+“Independence encouraged a return to local autonomy rather than a strengthening of ties between the north and the center.” pg.28
+Throughout the class, we’ve had a common theme of identity crisis amongst the Mexican people and this quote continues to highlight that crisis. There is this struggle to find common ground among the natives and it causes political instability as well as a complexity of Mexican pride. Though it is easy to blame the people for not pushing for unity, it is undeniable that the government played a major role in the division of the northern and central regions. For example, the 1824 constitution declared California and New Mexico as territories, yet they had no actual power over themselves. Once again, Mexico left its people and its territories in the dust with no consideration of their beings. In my opinion, the annexation of the northern frontier from Mexico was all around the better outcome. Although Mexico is a great country culturally, it has much difficulty with unison and corruption. 
+
 Andrew Barnhart (@arb205)
 “In an attempt to control immigration and bring the northern frontier firmly into its sphere of influence, the Mexican government abolished slavery and imposed high taxes.” Pg. 31
    
