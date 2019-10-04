@@ -5,6 +5,11 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+Kelssi Aguilar (@kelssiaguilar)
+“Both U.S citizens of Mexican descent and undocmented Mexican immigrants played a major part in the postwar economic boom on the border, particularly in the growth of the manufacturing and service sectors.” (pg. 105)
+
+When reading this quote, I saw it through the eyes of a child of immigrants. Seeing my parents both work two jobs, I’ve always had this perspective that migrants are generally hard working people. But reading it in a book and finally understanding the extent of how crucial immigrants are to the economy broadens my POV. In modern day America, people are so focused on the racist ideology that undocumented immigrants are “taking our jobs,” yet people don’t realize that they take the jobs Americans don’t want. A lot of migrants resort to picking produce, landscaping, construction, etc. I am more than certain that these are jobs ordinary Americans are running to get.  It is crucial to note that this country depends on the service sector and manufacturing business which has many migrant laborers. So far in the book we have focused on the how tourism helped the states and so on, but there hasn't been much credit given to one of the main marginalized groups that help this country run. The economic boost and success of the service sector is primarily due to undocumented immigrants and as citizens, we need to be aware and knowledgable. 
+
 Alyssia Williams (@arw85)
 
 “The preference for women workers may have unintentionally encouraged the male labor force to seek employment opportunities on the other side of the border, stimulating both legal and unauthorized migration to he United States.” (electronic)
