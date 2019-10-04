@@ -26,6 +26,12 @@ I chose this quote because I believe it continues to answer my question about th
 
 ******
 
+Tyler D’Ascenzo (tylerdascenzo)
+“Under (the maquila program) consumers could buy, duty-free, some eighty articles that could not be manufactured in Mexico as inexpensively as in the US and imported them freely was intended to stimulate retail sales on the Mexican side of the border” (page 122). 
+
+I chose this quote because it shows a symbiotic relationship between Mexico and the US border states.  More importantly, the consumers in Mexico benefit because of the products coming in freely, significantly lowering costs.  For Mexican consumers along the border this seems like a breath of fresh air.  Also, the US benefits from this relationship because they are producing goods and exporting them at wholesale costs.  This helps both economies, but I think it helps the US more so because it creates jobs and flushes more money into the border states economy faster. The US border states received funding and thrived during wartime.  With there being no foreign wars overseas, the US border economy was at a standstill and suffered without sufficient funding.  To me, I believe the manquila program implemented by Mexico encouraging the import of US goods helped both countries at the border. 
+***
+
 Javin Melvin (@jmelv) 
 “It is clear that after World War Two a true border economy emerged, reflecting a boundary that united rather than divided.” Page 123
 
