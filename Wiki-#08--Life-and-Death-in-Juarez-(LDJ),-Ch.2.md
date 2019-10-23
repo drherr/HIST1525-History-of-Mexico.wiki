@@ -5,8 +5,6 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
-
-***
 Tyler D’Ascenzo (@tylerdascenzo)
 “Pushing drugs across the border was a multimillion-dollar business, and in Juarez we had come to accept that some of the profits were used to finance other businesses, including to just name a few, restaurants, hotels, bars, event halls, hospitals, real estate companies, gyms and agribusinesses” (page 23) (mobile version).
 
