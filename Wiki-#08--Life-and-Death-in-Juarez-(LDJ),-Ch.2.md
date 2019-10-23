@@ -5,6 +5,12 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+Kelssi Aguilar -- (@kelssiaguilar) 
+“Violence and death tore through our neighborhoods with a surging intensity, as if to prove that the spiking social and political inequalities...would be paid for in human lives.” (pg. 22) 
+
+Violence itself is very much deeply rooted in Mexican history, so for it to be surfing through the streets of Juarez is not shocking. I also think its built up anger that Juarences have and unfortunately, instead of rioting and protesting, they are releasing this tension through violent means. I still think its deeper than that. Much of the violence is tied to narcos and the narco life. For many, their only way of survival is by joining the cartels and feuding for themselves. Don’t get me wrong, in no way am I condoning joining los narcos. But, it is undeniable that Juarences back then didn’t have many choices or opportunities. Even in the book its states that, “living in the city was like playing Russian roulette” (22). Whatever the case may be, in Juarez, there is no respect or care for human life. It's frightening to think what these people go through and it's even more frightening to think that these people fear for their lives on a daily basis.  
+
+
 Tyler D’Ascenzo (@tylerdascenzo)
 “Pushing drugs across the border was a multimillion-dollar business, and in Juarez we had come to accept that some of the profits were used to finance other businesses, including to just name a few, restaurants, hotels, bars, event halls, hospitals, real estate companies, gyms and agribusinesses” (page 23) (mobile version).
 
