@@ -5,6 +5,11 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+Andrew Barnhart (@ARB205)
+“Dozens of transnational corporations subcontracted companies to send recruiting buses to southern Mexico, reeling in tens of thousands of people who , at the rate of almost 100,000 per year, joined the industrious, boisterous life of the border city.” Pg. 21
+I chose this quote from the reading because it is amazing at the amount of migration and movement in a country per year to just one town in Mexico. The fact that over 100,000 people come to the city per year to work in the growing factories is an insane number. But the only thing that I don’t understand is that why would people want to go into this city, that has a murder rate of over 250 deaths per year. In my mind that would be a calling sign to not move to that city, but move to a different border city if you are looking for work. Another thing that was prevalent was the Cartel that operates in the city. They obviously control some part of the city officials or police force to be able to operate as freely as they do. The main question is, why move to this town that is riddled with violence, or are all the border industrial cities the same way
+****
+   
 Kiara DeVore (@KSD32)
 “Living in the city was like playing Russian roulette.” (pg.22) 
 
