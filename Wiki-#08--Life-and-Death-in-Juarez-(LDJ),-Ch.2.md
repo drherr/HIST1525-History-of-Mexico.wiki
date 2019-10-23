@@ -5,7 +5,7 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
-Kiara DeVore (KSD32)
+Kiara DeVore (@KSD32)
 “Living in the city was like playing Russian roulette.” (pg.22) 
 
 I found this quote interesting as it is describing just what living in Juarez was like around the time Vicente murdered his family. The city was extremely dangerous. Men were being picked up off the streets and out of homes, and women were being butchered for simply being women that worked. It seems like every time someone in Juarez took a step out of their home they were risking their life in some shape or form. Then again, being within their own homes didn’t stop the cartel kidnappings. Violence and death were common commodities of the city it would appear. This may give some understanding as to why Vicente was so detached when killing his family. If he saw all this brutal, horrific death from a youth age, by the time he was a teenager he was most likely desensitized. There is still the matter of Vicente just being a plain sociopath, considering the difference in reactions between himself, Uziel and Eduardo. In the end, all the violence, especially that of the cartel, was one of the driving factors as to why Vicente believed he could get away with murder. 
