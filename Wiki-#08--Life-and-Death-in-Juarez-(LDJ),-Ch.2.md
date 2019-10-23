@@ -16,6 +16,11 @@ Tyler D’Ascenzo (@tylerdascenzo)
 
 Without the cartels exporting drugs into the US, Juarez would struggle mightily.  Using revenue from the exporting of drugs to maintain your economy is not a very smart plan.  However, as stated earlier in this chapter, this was their only way to survive.  With the implantation of NAFTA, the citizens lost jobs and needed to find another way to make money.  Mexico rakes in so much profit from illegal drugs entering the US that they can use that money to build infrastructure.  Hospitals and restaurants and bars are key contributors to the economy because hospitals require skilled labor (hopefully) and help keep people healthy.  Restaurants and bars and other common businesses help provide work for less skilled citizens.  This helps circulate a semi stable flow of money in the Mexican economy, even though it from illegal exporting of drugs.  I can understand why people accepted the action of drugs leaving Mexico and going to the US.  It was their biggest export and helped inject money into Mexico which citizens desperately needed.  
 ***
+Javin Melvin(@Jmelv)
+“But even as the human suffering became more evident, soaring profits throughout the city overshadowed the violence.” Page 24 
+
+It seems like Mexicans are blind to the fact that there are major problems within their society. An innocent person gets killed, but it’s only the family that mourns. The judicial system never catches the criminal and the criminal keeps repeating his actions. It is just an endless cycle of brutality and ignorance by the Mexican government. This quote was chosen because it plays into the theme that the Mexican Government is corrupted and/or doesn’t care about the murderous ways of their citizens. Many peoples are killed daily and their families and friends mourn while the government is counting up their stacks of green paper habitually. Who in their right mind would care more about their profit, than innocent people dying in their neighborhood from random acts of violence? I guess we will never know the answer. Even Vicente didn’t think he was going to get caught, because it seemed like no cared about violence and murders in his city. This quote epitomizes the corruption and negligence of the government and society as a whole in Juarez.  
+****
 
 Alyssia Williams (@arw85)
 
