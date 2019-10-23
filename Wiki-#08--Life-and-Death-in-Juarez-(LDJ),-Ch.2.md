@@ -6,6 +6,13 @@
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
 
+***
+Tyler D’Ascenzo (@tylerdascenzo)
+“Pushing drugs across the border was a multimillion-dollar business, and in Juarez we had come to accept that some of the profits were used to finance other businesses, including to just name a few, restaurants, hotels, bars, event halls, hospitals, real estate companies, gyms and agribusinesses” (page 23) (mobile version).
+
+Without the cartels exporting drugs into the US, Juarez would struggle mightily.  Using revenue from the exporting of drugs to maintain your economy is not a very smart plan.  However, as stated earlier in this chapter, this was their only way to survive.  With the implantation of NAFTA, the citizens lost jobs and needed to find another way to make money.  Mexico rakes in so much profit from illegal drugs entering the US that they can use that money to build infrastructure.  Hospitals and restaurants and bars are key contributors to the economy because hospitals require skilled labor (hopefully) and help keep people healthy.  Restaurants and bars and other common businesses help provide work for less skilled citizens.  This helps circulate a semi stable flow of money in the Mexican economy, even though it from illegal exporting of drugs.  I can understand why people accepted the action of drugs leaving Mexico and going to the US.  It was their biggest export and helped inject money into Mexico which citizens desperately needed.  
+***
+
 Alyssia Williams (@arw85)
 
  “Men died for being narcos, women for being along. That is how we explained away the fear, the imminent danger we all lived in.” (pg 31 electronic)
