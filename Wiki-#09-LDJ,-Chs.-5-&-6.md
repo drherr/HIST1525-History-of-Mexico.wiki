@@ -5,6 +5,13 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+***************************
+Kiara DeVore (@ksd32)
+“By 2010, the plan had been reduced to a system of police, forensic experts and public prosecutors who were only able to present evidence and probable suspects in 3 of every 100 homicide cases throughout the city, a ratio that dipped even lower than before the reform.” (pg. 78) 
+
+This is giving great insight into the poor justice system that was in place in Ciudad Juarez. If a ratio of 3:100 was what the police and justice departments of the city was dealing with, then it should be no surprise that cartel members and other criminals felt that they had free run of the city. And then in seeing how information was stored by the police department in regards to homicides, that 3 percent starts to make sense. It appears that the second cartel involvement was confirmed the police department shriveled up and tossed the case. Criminals had impunity within the city. An impunity that ran so deep that everyone knew about it in the police and justice system, but did nothing to stop it. The inability to establish a working legal and justice system has done a long list of bad for Juarez. It has created an environment where instead of working out issues, it is far easier to pick up a gun and murder someone. Also, it appears that the introduction of a new system did not do such for the people of Juarez for a good period of time. This is ironic considering that the new system was financially backed by a country that believes it has one of the best justice systems in the world, the United States. 
+*************************************
+
 Javin Melvin (@Jmelv) 
 
 “He seemed to have a unique reaction to the crime rate: instead of anger, fear or dismay, what was actually bubbling up inside of him was a profound disregard for human life.” (Page 83)
