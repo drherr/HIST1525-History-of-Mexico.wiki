@@ -5,6 +5,14 @@
 "This is the quoted sentence, and it goes on for the rest of this line." (p.155)   
 I chose this sentence because........and my reason and explanation should go on for ten-ish sentences.
 ******************
+Kiara DeVore (@KSD32) 
+ 
+“What could ‘recovery’ possibly mean for a city drowning in 10,000 univestigated murders, including the murder of Armando?” (pg.187)
+
+This is a question that captures the entire essence of the book, and is a question that needs to be thought about. Does a city ever “recover” from having over 10,000 unsolved murders, mainly due to the deep rooted corruption of the police and justice system? Can a city that has been under the chokehold of cartel after cartel finally find its freedom and work itself to its true potential? Does the city of Juarez have the ability to change its violent culture and prove itself? To be a city where violence is not at every corner, and people aren’t fearfully to walk out of their homes. Where the youth of the city aren’t romanized into the life of a sicario lifestyle because there is nothing else for them, and children don’t kill their family because it’s easy to get away with. As the author stated, at the time in which “recovery” and Juarez were being used in the same sentence, deaths may have dropped, but the corruption game remained the same. Juarez’s chance at “recovery” will come one the issue of corruption is taken care off. The question is, when? And by the looks of it, that change is not coming any time soon. 
+
+*****************************************
+
 Javin Melvin (@Jmelv) 
 “’I don’t look into any of this drug trafficking business,’ he responded. ‘It’s a business that doesn’t concern me. What we do is look into what concerns us.’” (Page 191)
 Coming from a public defender, this is crazy to me. Drug trafficking is a major crime, especially in Mexico, and a public defender says that he doesn’t look into it. Drugs are a major export of Mexico and people are into drug trafficking every day. Those people, although they did something wrong, should be represented in court. Not many people have the money to be represented by lawyers, so public defenders should be accessible for them. I can only imagine how many people get book on drug charges, but I bet most people aren’t caught or the charges are dropped. Even though drugs are not the biggest problem in Juarez, if people are caught, the should represented. 
