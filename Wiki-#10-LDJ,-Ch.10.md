@@ -10,6 +10,12 @@ Kiara DeVore (@KSD32)
 “What could ‘recovery’ possibly mean for a city drowning in 10,000 univestigated murders, including the murder of Armando?” (pg.187)
 
 This is a question that captures the entire essence of the book, and is a question that needs to be thought about. Does a city ever “recover” from having over 10,000 unsolved murders, mainly due to the deep rooted corruption of the police and justice system? Can a city that has been under the chokehold of cartel after cartel finally find its freedom and work itself to its true potential? Does the city of Juarez have the ability to change its violent culture and prove itself? To be a city where violence is not at every corner, and people aren’t fearfully to walk out of their homes. Where the youth of the city aren’t romanized into the life of a sicario lifestyle because there is nothing else for them, and children don’t kill their family because it’s easy to get away with. As the author stated, at the time in which “recovery” and Juarez were being used in the same sentence, deaths may have dropped, but the corruption game remained the same. Juarez’s chance at “recovery” will come one the issue of corruption is taken care off. The question is, when? And by the looks of it, that change is not coming any time soon. 
+   
+Andrew Barnhart (@arb205)
+“It was only in April of 2012, when the US government presented a formal indictment in El Paso against the activities of the Sinaloa Cartel in Juarez…” Pg. 188
+
+I chose this quote because it shows that even the press and news media are afraid to even write stories or news articles about the Sinaloa cartel. The Reason being is that if they do speak out against them, they will more than likely either be killed or taken away and never seen again. This just speaks wonders about the fear factor in Mexico, not even in Juarez, but all over the country. If you speak out against one of these powers you will be kidnapped or killed. But this news journalists feel that if the US is involved and are now coming after the Cartel, they will be able to write all about the crimes and horrors that the cartel has done. Helping the US in catching them and hopefully shutting down the whole operation. This hope is very far out there, the reason being is that if you cut one head off of the snake, another will grow back. There needs to be change starting at the top, not at the bottom, but at the top.
+
 
 *****************************************
 Tyler D’Ascenzo (@tylerdascenzo)
